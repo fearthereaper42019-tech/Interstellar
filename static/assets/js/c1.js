@@ -250,6 +250,18 @@ fetch(path)
     return response.json();
   })
   .then(appsList => {
+    /* filter out unwanted entries */
+    appsList = appsList.filter(app => {
+      const name = app.name.toLowerCase();
+      if (
+        name.includes("interstellar faq") ||
+        name.includes("request an app") ||
+        name.includes("request a game")
+      ) {
+        return false;
+      }
+      return true;
+    });
     appsList.sort((a, b) => {
       if (a.name.startsWith("[Custom]")) {
         return -1;

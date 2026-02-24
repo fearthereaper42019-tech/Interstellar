@@ -9,11 +9,11 @@ body {
 }
 
 .settings-container {
-   display: flex;
-   flex-wrap: wrap;
-   justify-content: center;
+   display: grid;
+   /* two columns on wide screens, one on narrow */
+   grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
    gap: 20px;
-   padding: 20% 20px 20px 20px;
+   padding: 5% 20px 20px 20px;
 }
 
 .settings-title {
@@ -27,7 +27,9 @@ body {
 }
 
 .settings-card {
-   background-color: var(--background-settings);
+   /* glass effect: translucent with blur */
+   background-color: rgba(255,255,255,0.15);
+   backdrop-filter: blur(10px);
    border-radius: 10px;
    padding: 20px;
    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);

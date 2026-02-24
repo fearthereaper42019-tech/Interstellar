@@ -14,7 +14,33 @@
    margin-top: 30vh;
    margin-bottom: 5vh;
    transition: 0.35s ease;
+   /* base text-shadow for contrast */
    text-shadow: 2px 4px 6px rgb(0, 0, 0, 0.2);
+}
+
+/* white-flow and purple-v4 glow animations */
+.flow-text {
+   animation: glow-white 1.5s infinite alternate;
+}
+
+.version {
+   color: purple;
+   animation: glow-purple 1.5s infinite alternate;
+}
+
+@keyframes glow-white {
+   from { text-shadow: 0 0 15px rgba(255,255,255,0.8); }
+   to   { text-shadow: 0 0 30px rgba(255,255,255,1); }
+}
+
+@keyframes glow-purple {
+   from { text-shadow: 0 0 15px rgba(128,0,128,0.8); }
+   to   { text-shadow: 0 0 40px rgba(128,0,128,1); }
+}
+
+@keyframes glow {
+   from { text-shadow: 0 0 10px rgba(128,0,128,0.7); }
+   to { text-shadow: 0 0 20px rgba(128,0,128,1); }
 }
 
 .title:hover {
@@ -41,6 +67,7 @@
    text-align: center;
    justify-content: center;
    align-items: center;
+   position: relative;
 }
 
 .truncate {
@@ -57,7 +84,7 @@
 input {
    padding: 20px;
    width: 550px;
-   border-radius: 5px;
+   border-radius: 25px;
    background: var(--background-column);
    text-align: center;
    font-size: 24px;

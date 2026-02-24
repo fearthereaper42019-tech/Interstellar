@@ -2,7 +2,9 @@
    width: 145px;
    transition: all 0.2s ease;
    cursor: pointer;
-   background: var(--background-column);
+   /* glass effect for tiles */
+   background: rgba(255,255,255,0.15);
+   backdrop-filter: blur(8px);
    border-radius: 5px;
    padding-left: 10px;
    padding-right: 10px;
@@ -47,6 +49,25 @@
    gap: 2.3em;
    flex-direction: row;
    margin-top: 30px;
+   opacity: 0.8; /* lower overall opacity */
+   /* blurred background for entire apps area */
+   background: rgba(255,255,255,0.1);
+   backdrop-filter: blur(8px);
+   padding: 20px;
+   border-radius: 15px;
+}
+
+.pinned {
+   margin-top: 20px;
+   display: flex;
+   flex-wrap: wrap;
+   justify-content: center;
+   gap: 2.3em;
+   /* blur background for pinned section also */
+   background: rgba(255,255,255,0.1);
+   backdrop-filter: blur(8px);
+   padding: 20px;
+   border-radius: 15px;
 }
 
 .pinned {
